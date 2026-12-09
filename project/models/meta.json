@@ -1,0 +1,41 @@
+{
+  "best": "BPNN-5",
+  "config": {
+    "hidden": [
+      32,
+      16
+    ],
+    "lr": 0.001,
+    "epoch": 300,
+    "bs": 32
+  },
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "train_medians": {
+    "Pregnancies": 3.0,
+    "Glucose": 117.0,
+    "BloodPressure": 72.0,
+    "SkinThickness": 29.0,
+    "Insulin": 125.0,
+    "BMI": 32.4,
+    "DiabetesPedigreeFunction": 0.382,
+    "Age": 29.0
+  },
+  "n_train": 614,
+  "n_test": 154,
+  "test_metrics": {
+    "Accuracy": 0.7077922077922078,
+    "Precision": 0.5918367346938775,
+    "Recall": 0.5370370370370371,
+    "F1": 0.5631067961165048,
+    "AUC": 0.7835185185185185
+  }
+}

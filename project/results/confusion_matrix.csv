@@ -1,0 +1,5 @@
+,BPNN (BPNN-5),Logistic Regression,Random Forest
+TN,80,82,85
+FP,20,18,15
+FN,25,27,25
+TP,29,27,29
